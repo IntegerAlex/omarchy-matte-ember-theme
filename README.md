@@ -1,30 +1,81 @@
 # Matte Black theme
 
-A low distraction dark theme for [Omarchy Linux](https://omarchy.org/), VScode, Zed Editor, NeoVim, iterm2, ghostty,... designed to be sleek and modern with a matte black aesthetic.
+A low-distraction dark theme for [Omarchy Linux](https://omarchy.org/),
+designed to be sleek and modern with a matte black aesthetic.
 
-![Omarchy Matte Black Theme](./images/matte-black-omarchy.webp)
+![Matte Black preview](./preview.png)
 
 ## Color palette
 
 ![Color palette](./images/omarchy-matte-black-pallette.webp)
 
+| Role | Color |
+| --- | --- |
+| Background | `#121212` |
+| Foreground | `#bebebe` |
+| Accent / blue | `#e68e0d` |
+| Red / magenta | `#D35F5F` |
+| Green (amber) | `#FFC107` |
+| Yellow (dark red) | `#c01d1d` |
+
+The full palette lives in [`colors.toml`](./colors.toml). Omarchy generates
+matching colors for the shell and bar, Hyprland, lock screen, Foot, Alacritty,
+Ghostty and Kitty, btop, Chromium, Neovim, VS Code, Helix, Obsidian, and more
+from that single file when the theme is applied — no per-app files to maintain.
+
 ## Installation
 
-The Matte Black theme is now an [official Omarchy theme](https://manuals.omamix.org/2/the-omarchy-manual/52/themes), so it is included Omarchy by default.
+Matte Black is also included with Omarchy by default. To install this
+repository's version instead:
 
-Install the [VScode theme](https://marketplace.visualstudio.com/items?itemName=TahaYVR.matteblack)
+```bash
+omarchy theme install https://github.com/IntegerAlex/matte-black-theme
+```
 
-Install the [Zed theme](https://zed.dev/extensions/matte-black)
+It installs as **Matte Black**. Reapply it any time with:
 
-[iterm2](https://iterm2colorschemes.com/)
+```bash
+omarchy theme set "Matte Black"
+```
 
-Matte Black in [NeoVim](https://github.com/tahayvr/matteblack.nvim)
+Cycle wallpapers with `omarchy theme bg next`. The four bundled wallpapers
+are in [`backgrounds/`](./backgrounds/).
 
-## Waybar
+## Editors
 
-Check out the [Waybar folder](./Waybar) for a custom setup that accompanies the Omarchy Matte Black theme.
+The theme repo ships no editor plugin files (Omarchy regenerates editor
+colors from `colors.toml` on install). For the dedicated Matte Black editor
+themes:
+
+- **VS Code:** [Matte Black on the Marketplace](https://marketplace.visualstudio.com/items?itemName=TahaYVR.matteblack)
+  (`TahaYVR.matteblack`)
+- **Zed:** [matte-black extension](https://zed.dev/extensions/matte-black)
+- **Neovim:** [matteblack.nvim](https://github.com/tahayvr/matteblack.nvim) —
+  with LazyVim, add:
+
+  ```lua
+  return {
+    { "tahayvr/matteblack.nvim", lazy = false, priority = 1000 },
+    {
+      "LazyVim/LazyVim",
+      opts = { colorscheme = "matteblack" },
+    },
+  }
+  ```
+
+- **iTerm2:** [iterm2colorschemes.com](https://iterm2colorschemes.com/)
+
+## Wallpapers
+
+- `1-black-waves.jpg` — bundled with the original theme.
+- `2-dark-ocean.jpg`, `3-black-dune.jpg`, `4-misty-forest.jpg` — photographs
+  sourced via [Wallhaven](https://wallhaven.cc/) ([dark ocean](https://wallhaven.cc/w/3k9ze6),
+  [black dune](https://wallhaven.cc/w/kw7r11),
+  [misty forest](https://wallhaven.cc/w/8oxdek)). Rights remain with their
+  respective photographers; see `LICENSE` for details.
+
+![Omarchy Matte Black theme](./images/matte-black-omarchy.webp)
 
 ### Acknowledgments
 
-- [Omarchy](https://omarchy.org/) Opinionated Arch/Hyprland Setup By DHH
-- [Waybar](https://github.com/Alexays/Waybar) Highly customizable Wayland bar for Sway and Wlroots based compositors.
+- [Omarchy](https://omarchy.org/) — Opinionated Arch/Hyprland Setup by DHH
