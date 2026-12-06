@@ -1,4 +1,4 @@
-# Matte Black theme
+# Matte Ember theme
 
 A low-distraction dark theme for [Omarchy Linux](https://omarchy.org/),
 designed to be sleek and modern with a matte black aesthetic.
@@ -8,7 +8,7 @@ with a molten-red accent and a semantically mapped matte ANSI palette —
 real moss green, amber yellow, steel blue — instead of the legacy mapping
 where amber played green and dark red played yellow.
 
-![Matte Black on workspace 5 — Neovim and btop](./images/workspace.png)
+![Matte Ember on workspace 5 — Neovim and btop](./images/workspace.png)
 
 ## Color palette
 
@@ -29,60 +29,57 @@ where amber played green and dark red played yellow.
 | Magenta (plum) | `#9d6fae` |
 | Brown | `#9c7a5c` |
 
-The full palette lives in [`colors.toml`](./colors.toml). Omarchy generates
-matching colors for the shell and bar, Hyprland, the lock screen, Foot,
-Alacritty, Ghostty and Kitty, btop, Chromium, Helix, Obsidian, VS Code, and
-agent tools from that single file when the theme is applied — no per-app
-files to maintain. Shell tokens and the launcher/dock app icons derive from
-the accent automatically (icons are redrawn in the theme's colors on every
-switch), so the whole desktop stays consistent from one palette.
+The full palette lives in [`colors.toml`](./colors.toml), verified against
+the table above.
+
+Verified on Omarchy 4.6.0: applying this theme regenerates the Omarchy
+shell and bar (including the spaces plugin's active-workspace accent,
+which derives from `accent`), Hyprland borders, Foot terminal colors, and
+the btop theme from `colors.toml`, and redraws the Papercraft launcher
+app icons in the accent color. Claims beyond that setup are intentionally
+omitted — they were not tested on the development system.
 
 ## Installation
 
-Omarchy bundles an earlier Matte Black by default (orange accent, legacy
-ANSI mapping). This repository is the bold molten-red edition, with its
-own wallpapers. Install it with:
+Omarchy bundles an earlier Matte Black by default (orange accent
+`#e68e0d`, legacy ANSI mapping). Matte Ember is a separate theme with a
+molten-red accent, semantic ANSI colors, and its own wallpapers, so both
+entries can live in the theme picker side by side.
 
 ```bash
-omarchy theme install https://github.com/IntegerAlex/matte-black-theme
+omarchy theme install https://github.com/IntegerAlex/omarchy-matte-ember-theme
 ```
 
-It installs as **Matte Black**. Reapply it any time with:
+It installs as **Matte Ember**. Reapply it any time with:
 
 ```bash
-omarchy theme set "Matte Black"
+omarchy theme set "Matte Ember"
 ```
 
-Because it shares the stock theme's name, installing it overlays the
-bundled Matte Black: the stock wallpapers remain in the rotation alongside
-the four in [`backgrounds/`](./backgrounds/). Cycle them with
-`omarchy theme bg next`. Remove `~/.config/omarchy/themes/matte-black`
-and reapply to go back to the pure stock theme.
+Cycle wallpapers with `omarchy theme bg next`. The four bundled
+wallpapers are in [`backgrounds/`](./backgrounds/).
 
-## Editors
+## Neovim
 
-Omarchy generates editor and agent themes from `colors.toml` on install
-(see above). The dedicated Matte Black editor ports below maintain their
-own palettes in their own repositories and may lag the accent/ANSI choices
-in `colors.toml`:
+With LazyVim, the dedicated [matteblack.nvim](https://github.com/tahayvr/matteblack.nvim)
+colorscheme can be selected with:
 
-- **VS Code:** [Matte Black on the Marketplace](https://marketplace.visualstudio.com/items?itemName=TahaYVR.matteblack)
-  (`TahaYVR.matteblack`)
-- **Zed:** [matte-black extension](https://zed.dev/extensions/matte-black)
-- **Neovim:** [matteblack.nvim](https://github.com/tahayvr/matteblack.nvim) —
-  with LazyVim, add:
+```lua
+return {
+  { "tahayvr/matteblack.nvim", lazy = false, priority = 1000 },
+  {
+    "LazyVim/LazyVim",
+    opts = { colorscheme = "matteblack" },
+  },
+}
+```
 
-  ```lua
-  return {
-    { "tahayvr/matteblack.nvim", lazy = false, priority = 1000 },
-    {
-      "LazyVim/LazyVim",
-      opts = { colorscheme = "matteblack" },
-    },
-  }
-  ```
-
-- **iTerm2:** [iterm2colorschemes.com](https://iterm2colorschemes.com/)
+Note that matteblack.nvim maintains its own palette, independent of
+`colors.toml`: as checked on the development system, its upstream colors
+include emerald green `#059669`, bright blue `#3B82F6`, and orange
+`#F59E0B` accents, which differ from the matte moss/steel/molten-red
+values above. Expect Neovim's greens and blues to differ from the
+terminal until the plugin palette is updated.
 
 ## Wallpapers
 
