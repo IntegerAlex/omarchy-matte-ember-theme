@@ -1,34 +1,39 @@
 # Matte Black — a low-distraction, sleek matte black palette for Omarchy.
 # Omarchy generates every app's colors from this file; no per-app files needed.
+#
+# Foundations stay matte black (#121212 / #bebebe). The accent is a molten
+# red, and the ANSI colors are mapped semantically: the original palette's
+# amber (#FFC107) is now yellow, its orange (#e68e0d) is now orange, and
+# green/cyan/blue/magenta are muted matte counterparts.
 
 mode = "dark"
 
-accent = "#e68e0d"
-selection = "#2a2a2a"
-muted = "#333333"
+accent = "#e0483a"
+selection = "#2d1b18"
+muted = "#38302b"
 
 background = "#121212"
 dark_background = "#0d0d0d"
 darker_background = "#090909"
-lighter_background = "#1e1e1e"
+lighter_background = "#211d1b"
 
 foreground = "#bebebe"
 dark_foreground = "#626262"
-light_foreground = "#8a8a8d"
-bright_foreground = "#bebebe"
+light_foreground = "#97908a"
+bright_foreground = "#ece7e2"
 
-red = "#D35F5F"
-yellow = "#c01d1d"
-orange = "#c63d3d"
-green = "#FFC107"
-cyan = "#bebebe"
-blue = "#e68e0d"
-magenta = "#D35F5F"
-brown = "#631e1e"
+red = "#d35f5f"
+yellow = "#ffc107"
+orange = "#e68e0d"
+green = "#7ba05b"
+cyan = "#63a69c"
+blue = "#7490b5"
+magenta = "#9d6fae"
+brown = "#9c7a5c"
 
-bright_red = "#B91C1C"
-bright_yellow = "#b90a0a"
-bright_green = "#FFC107"
-bright_cyan = "#eaeaea"
-bright_blue = "#f59e0b"
-bright_magenta = "#B91C1C"
+bright_red = "#e06a5f"
+bright_yellow = "#ffd23f"
+bright_green = "#9dbc76"
+bright_cyan = "#82c4b8"
+bright_blue = "#90a9cc"
+bright_magenta = "#bd8ac2"

@@ -13,10 +13,14 @@ designed to be sleek and modern with a matte black aesthetic.
 | --- | --- |
 | Background | `#121212` |
 | Foreground | `#bebebe` |
-| Accent / blue | `#e68e0d` |
-| Red / magenta | `#D35F5F` |
-| Green (amber) | `#FFC107` |
-| Yellow (dark red) | `#c01d1d` |
+| Accent (molten red) | `#e0483a` |
+| Red | `#d35f5f` |
+| Yellow (amber) | `#ffc107` |
+| Orange | `#e68e0d` |
+| Green (moss) | `#7ba05b` |
+| Cyan (teal) | `#63a69c` |
+| Blue (steel) | `#7490b5` |
+| Magenta (plum) | `#9d6fae` |
 
 The full palette lives in [`colors.toml`](./colors.toml). Omarchy generates
 matching colors for the shell and bar, Hyprland, lock screen, Foot, Alacritty,
