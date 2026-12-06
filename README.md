@@ -8,7 +8,7 @@ with a molten-red accent and a semantically mapped matte ANSI palette —
 real moss green, amber yellow, steel blue — instead of the legacy mapping
 where amber played green and dark red played yellow.
 
-![Matte Black preview](./preview.png)
+![Matte Black on workspace 5 — Neovim and btop](./images/workspace.png)
 
 ## Color palette
 
