@@ -56,7 +56,7 @@ It installs as **Matte Ember**. Reapply it any time with:
 omarchy theme set "Matte Ember"
 ```
 
-Cycle wallpapers with `omarchy theme bg next`. The four bundled
+Cycle wallpapers with `omarchy theme bg next`. The five bundled
 wallpapers are in [`backgrounds/`](./backgrounds/).
 
 ## Neovim
@@ -83,11 +83,15 @@ terminal until the plugin palette is updated.
 
 ## Wallpapers
 
-- `1-black-waves.jpg` — bundled with the original theme.
-- `2-dark-ocean.jpg`, `3-black-dune.jpg`, `4-misty-forest.jpg` — photographs
-  sourced via [Wallhaven](https://wallhaven.cc/) ([dark ocean](https://wallhaven.cc/w/3k9ze6),
-  [black dune](https://wallhaven.cc/w/kw7r11),
-  [misty forest](https://wallhaven.cc/w/8oxdek)).
+Palette-matched dark coastal photographs sourced via
+[Wallhaven](https://wallhaven.cc/), graded with a unified matte pass
+(desaturate, crush blacks):
+
+- `1-black-sand-vestrahorn.jpg` — [Wallhaven](https://wallhaven.cc/w/lqp99r)
+- `2-ember-sunset-water.jpg` — [Wallhaven](https://wallhaven.cc/w/nr99qm)
+- `3-ember-void.jpg` — [Wallhaven](https://wallhaven.cc/w/e7y338)
+- `4-monochrome-dune.jpg` — [Wallhaven](https://wallhaven.cc/w/0j718y)
+- `5-isuzu-dmax-dusk.jpg` — [Pexels](https://www.pexels.com/photo/18699934/)
 
 ## License
 
