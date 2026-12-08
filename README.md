@@ -56,8 +56,9 @@ It installs as **Matte Ember**. Reapply it any time with:
 omarchy theme set "Matte Ember"
 ```
 
-Cycle wallpapers with `omarchy theme bg next`. The five bundled
-wallpapers are in [`backgrounds/`](./backgrounds/).
+Cycle wallpapers with `omarchy theme bg next`. With background intros enabled,
+selecting the Isuzu D-Max wallpaper plays its [intro](./backgrounds/intros/5-isuzu-dmax-dusk.mp4)
+once, then settles on the [still wallpaper](./backgrounds/5-isuzu-dmax-dusk.jpg).
 
 ## Neovim
 
@@ -87,7 +88,6 @@ Palette-matched dark coastal photographs sourced via
 [Wallhaven](https://wallhaven.cc/), graded with a unified matte pass
 (desaturate, crush blacks):
 
-- `1-black-sand-vestrahorn.jpg` — [Wallhaven](https://wallhaven.cc/w/lqp99r)
 - `2-ember-sunset-water.jpg` — [Wallhaven](https://wallhaven.cc/w/nr99qm)
 - `3-ember-void.jpg` — [Wallhaven](https://wallhaven.cc/w/e7y338)
 - `4-monochrome-dune.jpg` — [Wallhaven](https://wallhaven.cc/w/0j718y)
